@@ -421,6 +421,7 @@ This group includes model-level streaming dialogue tests and component-level tur
 
 | Benchmark | Year | Evaluation Target | Paper / Resources |
 |-----------|------|-------------------|-------------------|
+| AICC Bench | 2026 | Search decisions given prior evidence and spoken answer accuracy by fixed deadlines or the next caller turn in 1,092 scripted English calls | [Paper](https://arxiv.org/abs/2612.30293) · [Data and code](https://huggingface.co/datasets/sungguk/aicc-bench) · [Demo](https://sunggukcha.github.io/aicc-bench/) |
 | DyaFDB | 2026 | Dyadic model-to-model dialogue: both participants are scored across cooperative and conflicting goals; four tasks and 140 scenarios | [Paper](https://arxiv.org/abs/2610.08125) · [Project](https://dyafdb.github.io/); scenarios and recording protocol announced for release |
 | DuplexAct-Bench | 2026 | Six conversational behaviors across contextual conditions, including proactive initiation, silence, interruption, and backchanneling; timing and content in English and Chinese | [Paper](https://arxiv.org/abs/2609.39446) · [Project](https://alitaxky.icu/DuplexAct-Bench/) |
 | Duplex-MPE | 2026 | Multi-party participation: response initiation, answer accuracy, silence preservation, and stopping after a human resolves a request | [Paper](https://arxiv.org/abs/2609.31948) · [Project](https://step-out.github.io/Duplex-MPE-Page/) |
