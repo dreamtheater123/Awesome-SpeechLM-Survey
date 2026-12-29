@@ -115,6 +115,7 @@ Code and checkpoint availability are recorded separately. Open weights do not im
 
 | Model | Paper / Release | Code | Weights | Year | Focus |
 |-------|-----------------|------|---------|------|-------|
+| Rush-Omni-2B | [GitHub repository](https://github.com/Shiyao-Huang/rush) | [Code](https://github.com/Shiyao-Huang/rush) | [Weights](https://huggingface.co/swmt/Rush-2B) | 2026 | Apache-2.0 2B native full-duplex model with audio, image and text input |
 | NemotronLabs VoiceChat | [An Open Full-duplex Speech-to-Speech Model with Tool Calling Capabilities](https://arxiv.org/abs/2609.21967) | [Code](https://github.com/NVIDIA-NeMo/Speech/tree/nemotron-labs-voicechat) | [11B](https://huggingface.co/nvidia/NVIDIA-NemotronLabs-VoiceChat-11B) | 2026 | Native full-duplex speech and tool calling |
 | Realtime-Venus | [A full-duplex interaction system with asynchronous delegation](https://arxiv.org/abs/2609.13814) | [Code](https://github.com/inclusionAI/Realtime-Venus) | [Audio / Omni](https://huggingface.co/inclusionAI/Realtime-Venus) | 2026 | Continuous speech or audiovisual interaction with asynchronous background reasoning and tools |
 | Gander | [Multimodal Duplex Interaction Agent](https://arxiv.org/abs/2609.08977) | [Code](https://github.com/Omni-Interaction-Gander/Omni-Interaction-Agent) | [Thinker / Talker](https://huggingface.co/Gander-Omni/Gander) | 2026 | MiniCPM-o 4.5-based full-duplex frontend with an asynchronous Brain; see [agent architecture](#speech-interaction-with-background-agents) |
